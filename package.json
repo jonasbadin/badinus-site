@@ -1,0 +1,1 @@
+{"name":"badinus-site","private":true,"type":"module","scripts":{"build":"esbuild src/cena.js --bundle --minify --format=iife --target=es2020 --legal-comments=eof --outfile=cena.js"},"devDependencies":{"esbuild":"^0.28.2","three":"^0.187.0"}}

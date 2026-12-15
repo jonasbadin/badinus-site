@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Badinus Tecnologia: soluções para o seu dia a dia</title>
+<meta name="description" content="A Badinus Tecnologia desenvolve programas e aplicativos para o dia a dia de pessoas e empresas. Cruz Alta, Rio Grande do Sul.">
+<link rel="canonical" href="https://badinus.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Badinus Tecnologia">
+<meta property="og:description" content="Desenvolvemos soluções para o seu dia a dia.">
+<meta property="og:url" content="https://badinus.com.br/">
+<meta name="theme-color" content="#0b1430">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23131f3a'/%3E%3Crect x='6' y='17' width='4' height='9' fill='%235a6fb0'/%3E%3Crect x='11.5' y='11' width='4' height='15' fill='%23f2a27b'/%3E%3Crect x='17' y='6' width='4' height='20' fill='%23ffd45e'/%3E%3Crect x='22.5' y='13' width='4' height='13' fill='%2371b7ee'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&display=swap" rel="stylesheet">
+<style>
+:root{--fundo:#0b1430;--claro:#c6d1ea;--sol:#ffc233;--margem:clamp(20px,5.5vw,88px)}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;background:var(--fundo)}
+body{font-family:"Bricolage Grotesque",system-ui,sans-serif;color:var(--claro);font-size:18px;line-height:1.55}
+.ceu{position:fixed;inset:0;height:100lvh;z-index:-2;background:
+  radial-gradient(60vmax 48vmax at 74% 38%,#2c56b4 0,#2c56b400 70%),
+  radial-gradient(46vmax 34vmax at 96% 92%,#b4533f80 0,#b4533f00 70%),
+  linear-gradient(#0b1430,#101d45)}
+#cena{position:fixed;left:0;top:0;width:100%;height:100lvh;z-index:-1;opacity:0;transition:opacity .6s}
+#cena[data-pronta]{opacity:1}
+a{color:inherit}
+:is(a,button):focus-visible{outline:3px solid var(--sol);outline-offset:4px;border-radius:8px}
+header{position:absolute;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:22px var(--margem);z-index:2}
+.marca{font-size:26px;font-weight:700;letter-spacing:-.02em;color:#fff;text-decoration:none}
+header nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:#fff;text-underline-offset:6px;text-decoration-thickness:1px}
+section{min-height:100svh;padding:110px var(--margem);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+section.passo{min-height:130svh}
+.fala{max-width:min(46vw,680px);display:grid;gap:22px;justify-items:start}
+h1,h2{color:#fff;font-weight:700;text-wrap:balance}
+h1{font-size:clamp(46px,min(5.2vw,11vh),88px);line-height:1.02;letter-spacing:-.025em}
+h2{font-size:clamp(36px,3.9vw,64px);line-height:1.05;letter-spacing:-.02em}
+.fala p{font-size:clamp(18px,1.5vw,22px);max-width:34ch}
+.acao{display:inline-flex;align-items:center;min-height:54px;padding:0 26px;margin-top:8px;border-radius:12px;background:var(--sol);color:#141c36;font-weight:700;font-size:18px;text-decoration:none;transition:background .2s}
+.acao:hover{background:#ffd670}
+#contato{justify-content:space-between;padding-bottom:28px;min-height:100svh}
+#contato .fala{max-width:min(86vw,900px)}
+.email{display:inline-flex;align-items:center;min-height:44px;font-size:16px;color:#fff;text-underline-offset:4px;text-decoration-thickness:1px}
+dialog{margin:auto;width:min(540px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;border:0;border-radius:20px;padding:clamp(22px,4vw,36px);background:#f3f6fc;color:#33405f;box-shadow:0 30px 90px #050a1c}
+dialog::backdrop{background:#070d21b8;backdrop-filter:blur(6px)}
+dialog[open]{animation:sobe .35s cubic-bezier(.2,.8,.2,1)}
+@keyframes sobe{from{opacity:0;transform:translateY(26px)}}
+dialog .topo{display:flex;justify-content:space-between;align-items:start;gap:16px;margin-bottom:18px}
+dialog h2{color:#101a38;font-size:clamp(26px,3.4vw,34px)}
+dialog form{display:grid;gap:16px}
+dialog label{display:grid;gap:6px;font-weight:600;font-size:16px;color:#101a38}
+dialog :is(input,textarea){font:inherit;font-weight:400;font-size:17px;color:#101a38;background:#fff;border:1.5px solid #8794b3;border-radius:10px;padding:12px 14px;min-height:50px;width:100%}
+dialog textarea{min-height:120px;resize:vertical}
+dialog :is(input,textarea,button):focus-visible{outline:3px solid #2a6ff0;outline-offset:1px;border-radius:10px}
+dialog .acao{border:0;font:inherit;font-weight:700;cursor:pointer;justify-content:center;margin:4px 0 0}
+.fecha{flex:none;font:inherit;font-size:16px;font-weight:600;color:#101a38;background:none;border:0;min-height:44px;padding:0 4px;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+#aviso{font-size:16px}#aviso:empty{display:none}
+.dados{align-self:stretch;margin:0 calc(var(--margem)*-1) -28px;padding:20px 230px 20px var(--margem);background:#0b1430;display:flex;flex-wrap:wrap;gap:4px 34px;font-size:16px;font-style:normal}
+.dados strong{color:#fff;font-weight:600}
+#pausa{position:fixed;right:var(--margem);bottom:12px;z-index:3;font:inherit;font-size:15px;font-weight:600;color:#fff;background:#0b1430;border:1px solid #51618a;border-radius:10px;min-height:44px;padding:0 16px;cursor:pointer}
+#pausa:hover{border-color:#fff}
+@media (max-aspect-ratio:19/20){
+  section{justify-content:flex-start;padding-top:104px}
+  section.passo{min-height:140svh}
+  .fala,#contato .fala{max-width:none;gap:16px}
+  h1{font-size:clamp(34px,10.4vw,72px)}
+  h2{font-size:clamp(32px,9vw,60px)}
+  #contato{justify-content:space-between}
+  .dados{padding:20px var(--margem) 72px;display:grid}
+  .ceu{background:radial-gradient(90vmax 50vmax at 50% 66%,#2c56b4 0,#2c56b400 70%),linear-gradient(#0b1430,#101d45)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}#cena{transition:none}}
+</style>
+</head>
+<body>
+<div class="ceu" aria-hidden="true"></div>
+<canvas id="cena" aria-hidden="true"></canvas>
+<header>
+  <a class="marca" href="/">Badinus</a>
+  <nav><a href="#contato" data-abre>Fale com a gente</a></nav>
+</header>
+<main>
+  <section data-passo>
+    <div class="fala">
+      <h1>Desenvolvemos soluções para o seu dia a dia.</h1>
+      <p>Programas e aplicativos simples de usar, para quem tem mais o que fazer.</p>
+      <a class="acao" href="#contato" data-abre>Conte o que você precisa</a>
+    </div>
+  </section>
+  <section class="passo" data-passo>
+    <div class="fala">
+      <h2>Aplicativos que resolvem na palma da mão</h2>
+      <p>No iPhone e no Android, para decidir na hora e de onde você estiver.</p>
+    </div>
+  </section>
+  <section class="passo" data-passo>
+    <div class="fala">
+      <h2>Sistemas que mostram como vai o negócio</h2>
+      <p>Abrem no navegador, no computador ou no celular, sem nada para instalar.</p>
+    </div>
+  </section>
+  <section class="passo" data-passo>
+    <div class="fala">
+      <h2>Da bagunça à ordem, peça por peça</h2>
+      <p>Primeiro entendemos como a tarefa é feita hoje. Depois tiramos os passos que sobram.</p>
+    </div>
+  </section>
+  <section id="contato" data-passo>
+    <div class="fala">
+      <h2>Conte o que toma o seu tempo</h2>
+      <a class="acao" href="mailto:jonasbadin@gmail.com" data-abre>Escrever para a Badinus</a>
+      <a class="email" href="mailto:jonasbadin@gmail.com">jonasbadin@gmail.com</a>
+    </div>
+    <address class="dados">
+      <strong>Badinus Tecnologia Ltda</strong>
+      <span>CNPJ 69.737.916/0001-25</span>
+      <span>Av. Presidente Vargas, 919C, Centro, Cruz Alta/RS, 98005-117</span>
+    </address>
+  </section>
+</main>
+<dialog id="contate" aria-labelledby="contate-t">
+  <div class="topo">
+    <h2 id="contate-t">Conte o que você precisa</h2>
+    <button class="fecha" type="button">Fechar</button>
+  </div>
+  <form>
+    <label>Seu nome <input name="nome" autocomplete="name" required></label>
+    <label>E-mail ou WhatsApp para a resposta <input name="retorno" required></label>
+    <label>O que você quer resolver <textarea name="mensagem" required></textarea></label>
+    <button class="acao" type="submit">Enviar mensagem</button>
+    <p id="aviso" role="status"></p>
+  </form>
+</dialog>
+<button id="pausa" type="button">Pausar animação</button>
+<script>
+(()=>{
+const PARA="jonasbadin@gmail.com",d=document.getElementById("contate"),f=d.querySelector("form"),aviso=document.getElementById("aviso");
+document.querySelectorAll("[data-abre]").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();aviso.textContent="";d.showModal()}));
+d.querySelector(".fecha").addEventListener("click",()=>d.close());
+d.addEventListener("click",e=>{if(e.target===d)d.close()});
+f.addEventListener("submit",e=>{e.preventDefault();const v=new FormData(f),nl=String.fromCharCode(13,10);
+  const corpo=v.get("mensagem")+nl+nl+v.get("nome")+nl+"Responder para: "+v.get("retorno");
+  location.href="mailto:"+PARA+"?subject="+encodeURIComponent("Contato pelo site: "+v.get("nome"))+"&body="+encodeURIComponent(corpo);
+  aviso.textContent="A mensagem foi para o seu programa de e-mail. Falta só enviar por lá. Se ele não abriu, escreva para "+PARA+"."});
+})();
+</script>
+<script src="cena.js" defer></script>
+</body>
+</html>
